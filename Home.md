@@ -1,5 +1,6 @@
 ![](http://2.bp.blogspot.com/-HpBtNeAJrAE/VVxM-hTzgyI/AAAAAAAAAdw/AQagectKJ1I/s1600/monster4k.jpg)
-#include <std_disclaimer.h>
+
+# DISCLAIMER
 
 `/*`
 `* Your warranty is now void.`
