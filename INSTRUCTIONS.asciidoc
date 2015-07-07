@@ -1,0 +1,10 @@
+                              # Instructions:
+
+##If you want to install the Kernel, follow this:
+
+*Install a custom recovery like twrp/cwm.philz
+*Download the Kernel from below and copy it to your external SD Card
+*Reboot to your recovery by pressing volume up, home button and power button at the same time.
+*Install zip/select the kernel
+*Wipe cache and dalvik cache (recommand)
+*Reboot
