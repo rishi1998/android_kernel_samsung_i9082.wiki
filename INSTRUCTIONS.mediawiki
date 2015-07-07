@@ -1,6 +1,6 @@
                               # Instructions:
 
-##If you want to install the Kernel, follow this:
+#If you want to install the Kernel, follow this:
 
 *Install a custom recovery like twrp/cwm.philz
 *Download the Kernel from below and copy it to your external SD Card
