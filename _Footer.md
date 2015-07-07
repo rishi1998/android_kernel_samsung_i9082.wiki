@@ -5,3 +5,4 @@
 **[FEATURES](https://github.com/rishi1998/android_kernel_samsung_i9082/wiki/FEATURES)**
 
 **[INSTRUCTIONS](https://github.com/rishi1998/android_kernel_samsung_i9082/wiki/INSTRUCTIONS)**
+***
